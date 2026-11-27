@@ -30607,5 +30607,121 @@
    }
   ],
   "editionYear": ""
+ },
+ {
+  "category": "Novel",
+  "format": "Paperback",
+  "platform": "",
+  "confidence": "High",
+  "shelfRef": "",
+  "perspective": "In-Universe",
+  "status": "Not started",
+  "barcodeSources": [
+   "Open Library",
+   "Penguin UK"
+  ],
+  "barcodeConfidence": "High",
+  "barcodeIdConfidence": "High",
+  "barcodeMatchConfidence": "High",
+  "barcodeReviewed": false,
+  "barcodeNote": "",
+  "barcodeDate": "2026-11-27",
+  "coverLink": "",
+  "coverCredit": "",
+  "publisher": "Penguin Books",
+  "year": 2025,
+  "editionYear": 2026,
+  "canon": [
+   "Canon"
+  ],
+  "id": "novel-batch10-1",
+  "title": "Star Wars: The Acolyte: Wayseeker",
+  "series": "The High Republic",
+  "creator": "Justina Ireland",
+  "notes": "UK Penguin paperback of the adult novel (Random House Worlds, May 2025). Set in the High Republic era, decades before The Acolyte series.",
+  "blurb": "Years after the fall of Starlight Beacon, Jedi Master Vernestra Rwoh has left the Order's rules behind and wanders the Outer Rim as a Wayseeker, answering only to the Force. Her path crosses that of Jedi Master Indara, and together they face a dangerous past that links back to the troubled legacy of the High Republic.",
+  "rating": "Goodreads ~3.96/5 (unverified)",
+  "trivia": "Wayseeker is Vernestra Rwoh's first adult-novel starring role, following her rise from youngest Jedi Knight in the High Republic middle-grade books.",
+  "inUniverseDate": "160 BBY",
+  "sequenceInYear": 0,
+  "barcode": "9781804948316",
+  "isbn13": "9781804948316",
+  "isbn10": "",
+  "pages": 304,
+  "editionDate": "2026",
+  "barcodeSourceUrl": "https://www.penguin.co.uk/books/459731/star-wars-the-acolyte-wayseeker-by-ireland-justina/9781804948316",
+  "images": [
+   {
+    "url": "images/standard/novel-batch10-1-0.webp",
+    "label": "Standard"
+   },
+   {
+    "url": "images/novel-batch10-1-0.jpg",
+    "label": "My photo"
+   },
+   {
+    "url": "images/novel-batch10-1-1.jpg",
+    "label": "Stock photo"
+   }
+  ],
+  "showEarlierStock": true
+ },
+ {
+  "category": "Novel",
+  "format": "Paperback",
+  "platform": "",
+  "confidence": "High",
+  "shelfRef": "",
+  "perspective": "In-Universe",
+  "status": "Not started",
+  "barcodeSources": [
+   "Open Library",
+   "Penguin UK"
+  ],
+  "barcodeConfidence": "High",
+  "barcodeIdConfidence": "High",
+  "barcodeMatchConfidence": "High",
+  "barcodeReviewed": false,
+  "barcodeNote": "",
+  "barcodeDate": "2026-11-27",
+  "coverLink": "",
+  "coverCredit": "",
+  "publisher": "Penguin Books",
+  "year": 2025,
+  "editionYear": 2026,
+  "canon": [
+   "Canon"
+  ],
+  "id": "novel-batch10-2",
+  "title": "Star Wars: Reign of the Empire: The Mask of Fear",
+  "series": "Reign of the Empire",
+  "creator": "Alexander Freed",
+  "notes": "UK Penguin paperback of the first Reign of the Empire novel (Random House Worlds, Feb 2025).",
+  "blurb": "During the Galactic Empire's first terrifying year, Mon Mothma, Bail Organa and Saw Gerrera each face the encroaching darkness. Before they become architects of the Rebel Alliance, each must find purpose in a changing galaxy while harbouring secrets, fears and hopes for a future that may never come, unless they act.",
+  "rating": "Goodreads ~3.96/5 (~3,850 ratings)",
+  "trivia": "The title comes from Karis Nemik's manifesto line in Andor, \"Oppression is the mask of fear\", and the cover shows Mon Mothma alone in the Imperial Senate.",
+  "inUniverseDate": "19 BBY",
+  "sequenceInYear": 8,
+  "barcode": "9781804948279",
+  "isbn13": "9781804948279",
+  "isbn10": "",
+  "pages": 496,
+  "editionDate": "March 30, 2026",
+  "barcodeSourceUrl": "https://www.penguin.co.uk/books/459729/star-wars-the-mask-of-fear-by-freed-alexander/9781804948279",
+  "images": [
+   {
+    "url": "images/standard/novel-batch10-2-0.webp",
+    "label": "Standard"
+   },
+   {
+    "url": "images/novel-batch10-2-0.jpg",
+    "label": "My photo"
+   },
+   {
+    "url": "images/novel-batch10-2-1.jpg",
+    "label": "Stock photo"
+   }
+  ],
+  "showEarlierStock": true
  }
 ]
